@@ -1,0 +1,41 @@
+species,arm,rep,spearman,max_iter,learning_rate,max_leaf_nodes
+human,size + topological,0,0.36222734565790043,400,0.1,15
+human,size + topological,1,0.4060684278622813,400,0.1,15
+human,size + topological,2,0.3674318422204317,400,0.1,15
+human,size + topological,3,0.3658743069116577,400,0.1,15
+human,size + topological,4,0.34250331753557584,400,0.1,15
+human,size + topological,5,0.3186540758847583,400,0.1,15
+human,size + topological,6,0.2733495881026458,400,0.1,15
+human,size + topological,7,0.41396244745164407,400,0.1,15
+human,size + topological,8,0.33745349763131016,400,0.1,15
+human,size + topological,9,0.3767767860664696,400,0.1,15
+human,size + topo + spectral,0,0.4884297917565084,400,0.1,31
+human,size + topo + spectral,1,0.4493541420404023,400,0.1,31
+human,size + topo + spectral,2,0.4414588595920006,400,0.1,31
+human,size + topo + spectral,3,0.47002258954996895,400,0.1,31
+human,size + topo + spectral,4,0.47528224796230356,400,0.1,31
+human,size + topo + spectral,5,0.38576199146274837,400,0.1,31
+human,size + topo + spectral,6,0.30297498494172753,400,0.1,31
+human,size + topo + spectral,7,0.5107767348635801,400,0.1,31
+human,size + topo + spectral,8,0.3932047129302566,400,0.1,31
+human,size + topo + spectral,9,0.4051077371092652,400,0.1,31
+rat,size + topological,0,0.315799663056917,400,0.1,15
+rat,size + topological,1,0.2377073822478351,400,0.1,15
+rat,size + topological,2,0.21264700473255346,400,0.1,15
+rat,size + topological,3,0.35973967361165016,400,0.1,15
+rat,size + topological,4,0.3100724689619984,400,0.1,15
+rat,size + topological,5,0.12765682077916876,400,0.1,15
+rat,size + topological,6,0.3398008269264692,400,0.1,15
+rat,size + topological,7,0.3235385581303968,400,0.1,15
+rat,size + topological,8,0.3377283240740211,400,0.1,15
+rat,size + topological,9,0.3773811741225828,400,0.1,15
+rat,size + topo + spectral,0,0.3832883933717096,200,0.1,31
+rat,size + topo + spectral,1,0.2995685577654222,200,0.1,31
+rat,size + topo + spectral,2,0.3953248337439275,200,0.1,31
+rat,size + topo + spectral,3,0.4579392531522544,200,0.1,31
+rat,size + topo + spectral,4,0.39825289313861406,200,0.1,31
+rat,size + topo + spectral,5,0.3235347642483884,200,0.1,31
+rat,size + topo + spectral,6,0.37813805628230474,200,0.1,31
+rat,size + topo + spectral,7,0.3833003762359328,200,0.1,31
+rat,size + topo + spectral,8,0.37655325227001574,200,0.1,31
+rat,size + topo + spectral,9,0.5433158173174693,200,0.1,31

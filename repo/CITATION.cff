@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "Spectral and entropic molecular graph invariants: predictive validation code"
+authors:
+  - family-names: "K"
+    given-names: "Saleema"
+    orcid: "https://orcid.org/0009-0003-2217-0799"
+    affiliation: "Department of Computer Science, MES Keveeyam College, Valanchery, Kerala, India"
+license: MIT
+repository-code: "https://github.com/USERNAME/spectral-invariants-metstab"
