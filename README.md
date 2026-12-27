@@ -6,6 +6,8 @@ Code and results for:
 > invariants: a case study on metabolic stability.* Submitted to
 > Computational Biology and Chemistry.
 
+![Graphical abstract](figures/graphical_abstract.png)
+
 Spectral and entropic invariants of the molecular graph are derived in closed
 form throughout the chemical graph theory literature, but their predictive
 value against measured properties has rarely been tested. This repository
